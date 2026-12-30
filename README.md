@@ -144,3 +144,6 @@ never logs brief, deliverable, sources, or the API key.
 Live proof verdict through the gate and scorer is still pending
 (separate founder-approved spend). The workflow gate step is the
 guardrail: branch on its decision before any pay or submit step.
+
+If Tribunl is useful to your agents, a [star](https://github.com/tribunl/tribunl-mastra) helps other developers find it.
+
